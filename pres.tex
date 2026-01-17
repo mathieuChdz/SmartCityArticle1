@@ -1,0 +1,120 @@
+\documentclass{beamer}
+
+\usetheme{Madrid}
+
+\title{Uncertainty and sensitivity analysis of a PWR LOCA sequence using
+parametric and non-parametric methods}
+
+\author{
+  \textbf{Eneko Zugazagoitia, Cesar Queral, Kevin Fernández-Cosials, Javier Gómez, Luis Felipe Durán, Jorge Sánchez-Torrijos, José María Posada} \\ 
+  \vspace{0.5cm}
+  \textit{\small Mathieu CHEDOZEAU | Raphael DUPUY}
+}
+
+\begin{document}
+
+\frame{\titlepage}
+
+% slide 1
+\begin{frame}{Contexte : la sureté nucléaire}
+  \begin{itemize}
+    \item Premier blabla
+    \item Deuxième blabla
+    \item Troisième blabla
+  \end{itemize}
+\end{frame}
+
+
+% slide 2
+\begin{frame}{Arrivée de la méthode BEPU}
+
+    \begin{itemize}
+    \item Jusqu’aux années 1980, les analyses de sûreté reposaient sur des
+    \textbf{approches conservatrices}, utilisant des hypothèses pénalisantes.
+    
+    \item L’approche \textbf{Best Estimate (BE)} a ensuite été introduite afin de
+    fournir des résultats plus réalistes.
+    
+    \item Pour un usage réglementaire, l’évaluation explicite des incertitudes
+    est devenue nécessaire, donnant naissance à la méthode
+    \textbf{Best Estimate Plus Uncertainty (BEPU)}.
+    
+    \item La BEPU combine :
+    \begin{itemize}
+        \item la quantification des incertitudes d’entrée,
+        \item leur propagation sur les \textbf{Figures of Merit} (ex. PCT, pression).
+    \end{itemize}
+    \end{itemize}
+
+\end{frame}
+
+
+% slide 3
+\begin{frame}{Arrivée de la méthode BEPU}
+
+\begin{figure}
+  \centering
+  \includegraphics[width=\linewidth]{fig/fig1.png}
+  \caption{Fig 1 : Marges de sécurité et valeurs calculées}
+\end{figure}
+
+\end{frame}
+
+% slide 4
+\begin{frame}{Notations importantes}
+
+\begin{itemize}
+    \item \textbf{Figure of Merit (FoM)} :
+    \begin{itemize}
+        \item physiquement représentative de la sûreté,
+        \item comparée à un critère d’acceptation réglementaire,
+        \item utilisée pour conclure si la situation est sûre ou non.
+
+    \vspace{0.5cm}
+
+        \item \textbf{FoM utilisées dans cette étude} :
+        \begin{itemize}
+            \item \textbf{PCT} : Peak Cladding Temperature
+            \item \textbf{LMO} : Local Maximum Oxidation
+        \end{itemize}
+
+    \end{itemize}
+
+    \vspace{0.5cm}
+
+
+    \item \textbf{PWR LOCA} : Pressurized Water Reactor – Loss Of Coolant Accident
+  
+\end{itemize}
+\end{frame}
+
+% slide 5
+\begin{frame}{Cadre de l'étude}
+    \begin{itemize}
+    \item L’étude porte sur un \textbf{LBLOCA} dans un PWR-W.
+    
+    \vspace{0.5em}
+
+    \item Les \textbf{Figures of Merit (FoM)} analysées sont :
+            \begin{itemize}
+                \item \textbf{PCT} : Peak Cladding Temperature,
+                \item \textbf{LMO} : Local Maximum Oxidation.
+            \end{itemize}
+    
+    \vspace{0.5em}
+
+    \item Méthodes utilisées :
+            \begin{itemize}
+                \item Méthodes non-paramétriques (Wilks/Wald method)
+                \item Approche binomiale
+                \item Méthodes paramétriques
+            \end{itemize}
+    
+    \vspace{0.3em}
+
+    \item Objectif : évaluer les incertitudes et comparer les niveaux de conservatisme.
+    \end{itemize}
+\end{frame}
+
+
+\end{document}
